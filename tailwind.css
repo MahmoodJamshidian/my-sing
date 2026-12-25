@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source "./src/**/*.{rs,html,css}";
+
+:root {
+    color-scheme: light;
+
+    --app-bg: #f8fafc;
+    --app-fg: #0f172a;
+    --app-card: #ffffff;
+    --app-border: #e2e8f0;
+    --app-muted: #64748b;
+    --app-primary: #6366f1;
+}
+
+.dark {
+    color-scheme: dark;
+
+    --app-bg: #0b1120;
+    --app-fg: #f1f5f9;
+    --app-card: #151e30;
+    --app-border: #263349;
+    --app-muted: #94a3b8;
+    --app-primary: #818cf8;
+}
+
+@theme inline {
+    --color-background: var(--app-bg);
+    --color-foreground: var(--app-fg);
+    --color-card: var(--app-card);
+    --color-border: var(--app-border);
+    --color-muted: var(--app-muted);
+    --color-primary: var(--app-primary);
+}

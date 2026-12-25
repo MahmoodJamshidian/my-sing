@@ -1,0 +1,22 @@
+[package]
+name = "my-sing"
+version = "0.1.0"
+authors = ["MJScript <61678782+MahmoodJamshidian@users.noreply.github.com>"]
+edition = "2021"
+
+[dependencies]
+dioxus = { version = "0.7.1", features = ["router", "fullstack"] }
+
+[features]
+default = ["web"]
+web = ["dioxus/web"]
+desktop = ["dioxus/desktop"]
+mobile = ["dioxus/mobile"]
+server = ["dioxus/server"]
+
+[workspace]
+members = [
+    "entity",
+    "migration",
+]
+resolver = "2"
